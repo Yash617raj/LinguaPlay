@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">व्याकरण खेळ</string>
+    <string name="games_title">व्याकरण खेळ</string>
+    <string name="next">पुढे</string>
+    <string name="correct">✅ बरोबर वाक्य!</string>
+    <string name="wrong">❌ चुकीचा क्रम!</string>
+    <string name="completed">🎉 तुम्ही सर्व प्रश्न पूर्ण केले आहेत!</string>
+    <string name="choose_language">भाषा निवडा</string>
+    <string name="good_morning">शुभ सकाळ</string>
+    <string name="good_afternoon">शुभ दुपार</string>
+    <string name="good_evening">शुभ संध्या</string>
+    <string name="arrange_words">शब्द योग्य क्रमाने लावा:</string>
+    <string name="error_spotter_title">चूक शोधा</string>
+    <string name="error_spotter_instruction">खालील वाक्यातील चुकीचा शब्द टॅप करा:</string>
+    <string name="grammar_tapper_title">व्याकरण टॅपर</string>
+    <string name="grammar_tapper_instruction">खालील वाक्यातील क्रियापदावर टॅप करा:</string>
+    <string name="grammar_correct">✅ %1$s क्रियापद आहे!</string>
+    <string name="grammar_wrong">❌ %1$s क्रियापद नाही.</string>
+
+        <string name="utilities_title">उपयुक्त साधने</string>
+        <string name="util_translator">भाषांतरक</string>
+        <string name="util_drawing">रेखाटन पॅड</string>
+        <string name="util_tts">मजकूर ते भाषण</string>
+        <string name="util_dictionary">शब्दकोश</string>
+
+        <string name="translator_title">भाषांतरक</string>
+        <string name="translator_hint">भाषांतर करण्यासाठी मजकूर प्रविष्ट करा</string>
+        <string name="translator_button">भाषांतर करा</string>
+        <string name="translator_result_default">भाषांतर येथे दिसेल</string>
+
+        <string name="drawing_title">रेखाटन पॅड</string>
+        <string name="drawing_clear">स्वच्छ करा</string>
+        <string name="drawing_instruction">दिलेला वाक्य तुमच्या भाषेत लिहा:</string>
+
+        <string name="tts_title">मजकूर ते भाषण</string>
+        <string name="tts_hint">बोलण्यासाठी मजकूर प्रविष्ट करा</string>
+        <string name="tts_button">बोला</string>
+
+        <string name="dictionary_title">शब्दकोश</string>
+        <string name="dictionary_hint">शब्द प्रविष्ट करा</string>
+        <string name="dictionary_button">शोधा</string>
+        <string name="dictionary_not_found">शब्द सापडला नाही.</string>
+
+
+</resources>

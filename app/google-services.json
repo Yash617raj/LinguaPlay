@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "977854183564",
+    "project_id": "grammergame",
+    "storage_bucket": "grammergame.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977854183564:android:87ee0a55107ae6076c23a9",
+        "android_client_info": {
+          "package_name": "com.example.linguaplayindia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD9NxTztsPlaaxZ3KmfPnFv3ZH_DxiISo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
